@@ -1,0 +1,4 @@
+CLOUD STORAGE INTEGRITY POLICY (v1.0)
+1. All production artifacts stored in object storage must remain immutable after approval.
+2. Any silent modification or deletion must be flagged as HIGH severity.
+3. Unregistered files uploaded outside CI/CD must be flagged as MEDIUM severity.

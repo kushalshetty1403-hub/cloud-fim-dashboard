@@ -1,0 +1,10 @@
+{
+  "service": "billing-api",
+  "environment": "production",
+  "tls_required": true,
+  "max_retries": 3,
+  "allowed_origins": [
+    "https://portal.example.edu",
+    "https://admin.example.edu"
+  ]
+}

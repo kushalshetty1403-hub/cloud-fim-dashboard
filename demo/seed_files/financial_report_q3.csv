@@ -1,0 +1,5 @@
+department,quarter,allocated_usd,spent_usd,status
+Engineering,Q3,120000,114500,APPROVED
+Security,Q3,85000,79200,APPROVED
+Operations,Q3,64000,61800,APPROVED
+Research,Q3,95000,91000,APPROVED
